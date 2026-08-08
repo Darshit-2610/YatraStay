@@ -49,7 +49,7 @@ Follow these steps to set up the project locally.
 
 ### 1. Clone the Repository
 ```bash
-git clone https://github.com/Darshit/YatraStay.git
+git clone https://github.com/Darshit-2610/YatraStay.git
 cd YatraStay
 ```
 
